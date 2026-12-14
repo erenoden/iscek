@@ -61,3 +61,5 @@ Mevcut sürümde katılımcı listesi bir sunucuya gönderilmez ve kalıcı bir 
 ## 📄 Lisans
 
 Bu depoda belirtilen lisans koşulları geçerlidir. Lisans dosyasını inceleyin.
+
+Bu proje kişisel kullanım için geliştirilmiştir.
