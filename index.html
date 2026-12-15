@@ -321,14 +321,14 @@
       <div class="card">
         <div class="card-title">
           <span>👥 Katılımcı Listesi</span>
-          <span class="badge" id="countBadge">60 Kişi</span>
+          <span class="badge" id="countBadge">41 Kişi</span>
         </div>
 
         <textarea id="bulkInput" placeholder="Her satıra bir isim gelecek şekilde listenizi buraya yapıştırabilirsiniz..."></textarea>
 
         <div class="btn-row">
           <button class="btn-primary" onclick="loadFromTextarea()">Listeyi Uygula</button>
-          <button class="btn-secondary" onclick="loadSample60()">Örnek 60 Kişi Yükle</button>
+          <button class="btn-secondary" onclick="loadSample60()">Varsayılan Listeyi Yükle</button>
           <button class="btn-danger" onclick="clearList()">Temizle</button>
         </div>
 
@@ -387,18 +387,20 @@
     }
 
     const SAMPLE_60 = [
-      "Ahmet Yılmaz", "Ayşe Kaya", "Mehmet Demir", "Fatma Şahin", "Mustafa Çelik",
-      "Zeynep Yıldız", "Emre Aydın", "Elif Özdemir", "Burak Arslan", "Selin Doğan",
-      "Caner Kılıç", "Merve Aslan", "Murat Çetin", "Ebru Kara", "Hakan Koç",
-      "Gizem Kurt", "Serkan Özkan", "Esra Şimşek", "Tolga Polat", "Büşra Özcan",
-      "Onur Çakır", "Derya Erdoğan", "Volkan Yavuz", "Ceren Can", "Gökhan Acar",
-      "İrem Şen", "Oğuzhan Aktaş", "Pınar Yalçın", "Kerem Güler", "Seda Tekin",
-      "Barış Korkmaz", "Gamze Bulut", "Uğur Keskin", "Melis Ünal", "Deniz Avcı",
-      "Tuğba Bozkurt", "Sinan Coşkun", "Hande Sarı", "Kaan Taş", "Aslı Güneş",
-      "Erkan Kaplan", "Begüm Yüksel", "Alperen Demirci", "Nazlı Öztürk", "Cem Karaca",
-      "İpek Aksoy", "Furkan Başaran", "Duygu Tuncer", "Yusuf Erol", "Buse Sezer",
-      "Tarık Dinç", "Sinem Erdem", "Berkay Uçar", "Cansu Mutlu", "Mert Vural",
-      "Özge Ateş", "Koray Bayraktar", "Damla Sönmez", "Arda Güngör", "Ece Karahan"
+      "AYŞE ÇANKAYA", "BAHAR FAKİROĞLU", "BİRANT KAŞ",
+      "BUKET ABACI ÖZGEN", "BUSE TUNA", "BÜŞRA AKSOY",
+      "ÇAĞKAN KÖLEOĞLU", "DAMLANUR BÜYÜKŞEN", "EKREM KİRAY",
+      "EREN ÖDEN", "ESRA DİRİL", "ESRA GÜVEN",
+      "EZGİ ÇEVİK", "FATMA NEVA ŞEN", "GÜLŞAH YILMAZ",
+      "HATİCE KÜBRA BIÇAKÇI", "İFFET DENİZ ATAMAN", "İREM TAYYAR",
+      "JÜLİDE AKPINAR", "LEVENT DENİZER", "MELİKE UÇUN",
+      "MERVE ÖZGÜÇ", "MUSTAFA AVCI", "NAGİHAN DENİZER",
+      "NUR DEMİR", "OSMAN KARABOYUN", "ÖZGE KIYICI",
+      "PERVİN ZIK", "SABRİ MENGEN", "SALİH AZİZ ÇAYLAR",
+      "SEDAY PAFTALI", "SELİN TAŞKIN", "SERAP PEHLİVAN",
+      "SEREN ÇELİMLİ", "SEREN DİNÇER", "SİMGE ÖZDEMİR",
+      "SİMLA GENÇEL", "TÜLİN ÜNSAL", "YASEMİN ÖZHAN",
+      "YEŞİM MORAY", "PINAR ÖZBALTAN"
     ];
 
     let participants = [...SAMPLE_60];
@@ -483,7 +485,7 @@
       participants = [...SAMPLE_60];
       resetDraw(false);
       renderParticipants();
-      showToast('Örnek 60 kişilik liste yüklendi!');
+      showToast('41 kişilik ekip listesi yüklendi!');
     }
 
     function clearList() {
